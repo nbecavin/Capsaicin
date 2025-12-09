@@ -1,3 +1,6 @@
 [submodule "third_party/gfx"]
 	path = third_party/gfx
 	url = https://github.com/gboisse/gfx.git
+[submodule "assets/TestMedia"]
+	path = assets/TestMedia
+	url = https://github.com/nbecavin/TestMedia.git

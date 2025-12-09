@@ -1,10 +1,8 @@
 * text eol=lf
-
 # Documents
 *.docx     diff=astextplain
 *.pdf      diff=astextplain
 *.md       text diff=markdown
-
 # Graphics
 *.png      binary
 *.jpg      binary
@@ -14,19 +12,16 @@
 *.tiff     binary
 *.ico      binary
 *.exr      binary
-
 # Scripts
 *.bat      text eol=crlf
 *.cmd      text eol=crlf
 *.ps1      text eol=crlf
-
 # Archives
 *.7z       binary
 *.gz       binary
 *.tar      binary
 *.tgz      binary
 *.zip      binary
-
 # Sources
 *.c     text diff=cpp
 *.cc    text diff=cpp
@@ -38,32 +33,26 @@
 *.h++   text diff=cpp
 *.hh    text diff=cpp
 *.inl   text diff=cpp
-
 # Compiled Object files
 *.slo   binary
 *.lo    binary
 *.o     binary
 *.obj   binary
-
 # Precompiled Headers
 *.gch   binary
 *.pch   binary
-
 # Compiled Dynamic libraries
 *.so    binary
 *.dylib binary
 *.dll   binary
-
 # Compiled Static libraries
 *.lai   binary
 *.la    binary
 *.a     binary
 *.lib   binary
-
 # Executables
 *.exe   binary
 *.out   binary
 *.app   binary
-
 # Program Data Base
 *.pdb   binary
