@@ -67,28 +67,27 @@ constexpr array keyboardMappings = {
 };
 
 vector<CapsaicinMain::SceneData> const CapsaicinMain::scenes = {
-    {  .name                 = "Breakfast Room",
+    { .name             = "Breakfast Room",
      .fileName          = {"assets/CapsaicinTestMedia/breakfast_room/BreakfastRoom.gltf"},
      .useEnvironmentMap = true},
-    {                    .name = "Flying World",
-     .fileName =
-     {"assets/CapsaicinTestMedia/flying_world_battle_of_the_trash_god/FlyingWorld-BattleOfTheTrashGod.gltf"},
+    { .name             = "Flying World",
+     .fileName          = {"assets/CapsaicinTestMedia/flying_world_battle_of_the_trash_god/FlyingWorld-BattleOfTheTrashGod.gltf"},
      .useEnvironmentMap = true},
-    {     .name                 = "Gas Station",
+    { .name             = "Gas Station",
      .fileName          = {"assets/CapsaicinTestMedia/gas_station/GasStation.gltf"},
      .useEnvironmentMap = true},
-    {.name                 = "Tropical Bedroom",
+    { .name             = "Tropical Bedroom",
      .fileName          = {"assets/CapsaicinTestMedia/tropical_bedroom/TropicalBedroom.gltf"},
      .useEnvironmentMap = true},
-    {          .name                 = "Sponza",
+    { .name             = "Sponza",
      .fileName          = {"assets/CapsaicinTestMedia/sponza/Sponza.gltf"},
      .useEnvironmentMap = true},
-    {          .name                 = "Asobo Mansion",
-     .fileName          = {"assets/CapsaicinTestMedia/asobo_mansion/mansion.gltf"},
+    { .name             = "Asobo Mansion",
+     .fileName          = {"assets/TestMedia/asobo_mansion/mansion.gltf"},
      .useEnvironmentMap = true},
-    {   .name                 = "GI House",
-     .fileName          = {"assets/CapsaicinTestMedia/gi_house/gi_house.gltf"},
-     .useEnvironmentMap = true},
+    { .name             = "GI_Walt",
+     .fileName          = {"assets/TestMedia/gi_walt/gi_walt.gltf"},
+     .useEnvironmentMap = true}
 };
 
 vector<pair<string_view, filesystem::path>> const CapsaicinMain::sceneEnvironmentMaps = {

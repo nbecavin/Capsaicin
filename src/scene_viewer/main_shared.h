@@ -175,8 +175,8 @@ protected:
      */
     static void fileDropCallback(char const *filePath, uint32_t index, void *data) noexcept;
 
-    static constexpr auto defaultScene          = "Breakfast Room";
-    static constexpr auto defaultEnvironmentMap = "Kiara Dawn";
+    static constexpr auto defaultScene          = "GI_Walt";
+    static constexpr auto defaultEnvironmentMap = "White";
     static constexpr auto defaultRenderer       = "GI-1.1";
 
     GfxWindow  window;                              /**< Gfx window class */

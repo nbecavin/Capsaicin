@@ -292,6 +292,11 @@ void InitCachedTileLRU(in uint did : SV_DispatchThreadID)
 [numthreads(8, 8, 1)]
 void ReprojectScreenProbes(in uint2 did : SV_DispatchThreadID, in uint2 group_id : SV_GroupID, in uint2 local_id : SV_GroupThreadID, in uint local_index : SV_GroupIndex)
 {
+#if !PHOTON_USE_TEMPORAL_REPROJECTION
+	g_ScreenProbes_ProbeBuffer[did] = g_ScreenProbes_PreviousProbeBuffer[did];
+	return;
+#endif
+    
     float  depth        = g_DepthBuffer.Load(int3(did, 0)).x;
     float3 normal       = (all(did < g_BufferDimensions) ? g_GeometryNormalBuffer.Load(int3(did, 0)).xyz : float3(0.0f, 0.0f, 0.0f));
     bool   is_sky_pixel = (dot(normal, normal) == 0.0f ? true : false);
